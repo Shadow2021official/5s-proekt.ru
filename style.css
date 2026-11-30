@@ -283,20 +283,17 @@ body.modal-open {
 .backgr-glav-container {
     display: flex;
     justify-content: space-between;
-    overflow-x: hidden;
 }
 
 .backgr-glav {
     /* Rectangle 460 */
 width: 975px;
-height: 582px;
 background: #3E8BC5;
 }
 
 .development {
     /* Разработка и актуализация  проектов в сфере ЖКХ */
 width: 548px;
-height: 96px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
@@ -304,24 +301,22 @@ font-size: 38px;
 line-height: 48px;
 /* or 126% */
 color: #FFFFFF;
-margin-top: 117px;
+margin-top: 0px;
 }
 
 .content-backgr-glav {
-    margin-left: 310px;
+    margin-left: 0px;
 }
 
 .help {
     /* Помощь сертифицированных специалистов */
 width: 550px;
-height: 34px;
-margin-top: 39px;
+margin-top: 0px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 24px;
 line-height: 34px;
-
 color: #FFFFFF;
 
 }
@@ -332,7 +327,7 @@ color: #FFFFFF;
     box-sizing: border-box;
     width: 223px;
 height: 60px;
-margin-top: 81px;
+margin-top: 0px;
 cursor: pointer;
 }
 
@@ -362,8 +357,8 @@ color: #2568A8;
   display: inline-block;
   width: 47px;        
   height: 10px;
-  margin-top: 60px;
-  margin-left: 60px;
+  margin-top: 0px;
+  margin-left: 0px;
 }
 
 .arrow-right::before {
@@ -405,8 +400,8 @@ color: #2568A8;
   display: inline-block;
   width: 47px;        
   height: 10px;
-  margin-top: 60px;
-  margin-left: -110px;
+  margin-top: 0px;
+  margin-left: 0px;
 }
 
 .arrow-left::before {
@@ -445,6 +440,37 @@ color: #2568A8;
     border-left: 2px solid#FFFFFF;
 }
 
+.backgr-glav {
+    min-height: 582px;      
+    box-sizing: border-box;
+}
+
+.content-backgr-glav {
+    width: 1290px;
+    margin: 0 auto;                 
+    box-sizing: border-box;
+    padding: 106px 315px 80px;       
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 81px;                      
+}
+
+.backgr-text {
+    display: flex;
+    flex-direction: column;
+    gap: 39px;                      
+}
+
+.arrow-backgr {
+    display: flex;
+    gap: 13px;
+}
+
+.backgr-glav2 {
+    width: 905px;
+}
+
 .backgr2 {
     /* Rectangle 49 */
 height: 627px;
@@ -458,26 +484,31 @@ background: #F0F7FC;
 }
 
 .content-left {
+    display: flex;
+    flex-direction: column;
     margin: 0;
     width: 770px;
+    gap: 45px;
 }
 
 .content-right {
     width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 52px;
 }
 
 .advan {
     /* Преимущества */
 width: 713px;
-height: 127px;
 padding-top: 51px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 95px;
-line-height: 127px;
+line-height: 34px;
 color: rgba(215, 232, 244, 0.7);
-
+padding-top: 60px;
 }
 
 .priority {
@@ -485,14 +516,13 @@ color: rgba(215, 232, 244, 0.7);
 
 width: 433px;
 height: 48px;
-margin-top: -81px;
+margin-top: -31px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
 line-height: 48px;
 color: #2D2B2D;
-
 }
 
 .list-priority {
@@ -506,7 +536,7 @@ font-weight: 400;
 font-size: 18px;
 line-height: 24px;
 color: #2D2B2D;
-
+padding-left: 20px;
 }
 
 .list-priority li {
@@ -547,11 +577,9 @@ font-style: normal;
 font-weight: 500;
 font-size: 19px;
 line-height: 26px;
-/* or 137% */
-/* Style */
 color: #2D2B2D;
 padding-left: 40px;
-padding-top: 67px;
+padding-top: 60px;
 }
 
 .nin-zero {
@@ -565,7 +593,7 @@ line-height: 100px;
 /* identical to box height, or 100% */
 color: #2568A8;
 margin-left: 30px;
-margin-top: 40px;
+margin-top: 0px;
 display: flex;
 }
 
@@ -601,7 +629,7 @@ line-height: 100px;
 color: #2568A8;
 display: flex;
 margin-left: 30px;
-margin-top: 50px;
+margin-top: 0px;
 }
 
 .clients {
@@ -624,10 +652,12 @@ padding-left: 10px;
 }
 
 .container-company-usl {
+    position: relative;
     width: 1290px;
   margin: 0 auto;
   display: flex;
   flex-direction: column; 
+  padding-bottom: 128px;
 }
 
 .company-usl {
@@ -650,11 +680,11 @@ margin-top: 81px;
 
 .backgr3 {
     /* kisspng-building-architectural-drawing-architecture-sketch-hand-painted-city-building-5aa3a19269e656 1 */
-width: 1067px;
-height: 610px;
-margin-left: -310px;
-margin-top: -330px;
-z-index: -10;
+position: absolute;    
+    top: 280px;          
+    left: -300px;          
+    margin: 0;             
+    z-index: -10;
 }
 
 .btn-up {
@@ -800,12 +830,12 @@ background: #F0F7FC;
     /* История */
 
 width: 399px;
-height: 127px;
+padding-top: 64px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 95px;
-line-height: 127px;
+line-height: 20px;
 color: rgba(215, 232, 244, 0.7);
 margin-left: 40px;
 }
@@ -813,19 +843,17 @@ margin-left: 40px;
 .rost-comp {
     /* Рост компании */
 width: 282px;
-height: 48px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
 line-height: 48px;
 color: #2D2B2D;
-margin-top: -50px;
+padding-top: 0px;
 }
 
 .hr-rost-comp {
     /* Rectangle 46 */
-height: 90px;
 background: #3E8BC5;
 display: flex;
 margin-top: 51px;
@@ -841,7 +869,7 @@ font-weight: 700;
 font-size: 62px;
 line-height: 72px;
 color: #FFFFFF;
-padding-left: 290px;
+padding-left: 315px;
 padding-top: 5px;
 }
 
@@ -858,7 +886,7 @@ line-height: 48px;
 color: transparent;
 -webkit-text-stroke: 1px #FFFFFF;
   paint-order: stroke fill;
-padding-left: 505px;
+padding-left: 495px;
 padding-top: 15px;
 }
 
@@ -868,7 +896,7 @@ padding-top: 15px;
   width: 47px;        
   height: 10px;
   margin-top: 40px;
-  margin-left: 750px;
+  margin-left: 700px;
 }
 
 .arrow-right2::before {
@@ -996,6 +1024,7 @@ font-size: 38px;
 line-height: 48px;
 color: #2D2B2D;
 padding-top: 109px;
+padding-bottom: 70px;
 }
 
 .imgs-stage-up {
