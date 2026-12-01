@@ -1340,14 +1340,17 @@ padding-top: 15px;
 
 .backgr-map {
     /* Map */
-height: 817px;
+    position: relative;
+    width: 1880px;
+min-height: 817px;
 background: #F0F7FC;
 margin-top: 130px;
+z-index: 1;
 }
 
 .head-map {
     /* Карта оказания услуг */
-
+position: relative;
 width: 407px;
 height: 48px;
 font-family: 'Ubuntu';
@@ -1357,10 +1360,12 @@ font-size: 38px;
 line-height: 48px;
 color: #2D2B2D;
 padding-top: 130px;
+z-index: 10;
 }
 
 .text-map {
     /* Компания 5С-Проект оказывает услуги по всей России: от Камчатского края  до Мурманской области */
+    position: relative;
 width: 407px;
 height: 72px;
 font-family: 'Ubuntu';
@@ -1370,10 +1375,11 @@ font-size: 18px;
 line-height: 24px;
 color: #2D2B2D;
 padding-top: 38px;
+z-index: 10;
 }
 
 .button-map {
-
+position: relative;
 width: 203px;
 height: 60px;
 background: #2D2B2D;
@@ -1405,12 +1411,12 @@ padding-top: 17px;
 
 .map {
     /* Map */
-
+position: absolute;
 width: 1303px;
-height: 744.59px;
-margin-top: -320px;
-padding-left: 100px;
-z-index: 1;
+height: auto;
+top: 80px;
+left: 400px;
+z-index: 5;
 }
 
 .container-udost {
