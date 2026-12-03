@@ -68,6 +68,7 @@ padding: 20px;
 
 .icons {
     display: flex;
+    gap: 10px;
 }
 
 .contact-info {
@@ -84,7 +85,6 @@ padding: 20px;
 }
 
 .viber {
-    padding-left: 10px;
     width: 17px;
     height: 18px;
     display: block;
@@ -105,10 +105,11 @@ padding: 20px;
 
 
 .button-header2 {
-    padding: 18px 20px;
+    padding: 10px 20px;
     border: 2px solid #2568A8;
     text-decoration: none;
-    margin: 5px;
+    margin: 10px;
+    transition: all 0.3s ease-in;
 }
 
 
@@ -116,6 +117,7 @@ padding: 20px;
     font-weight: 600;
     color: #2568A8;
     text-align: center;
+    transition: all 0.3s ease-in;
 }
 
 .button-header2:hover {
@@ -344,6 +346,7 @@ color: #FFFFFF;
 padding: 10px 10px;
 margin-top: 0px;
 cursor: pointer;
+transition: all 0.3s ease-in;
 }
 
 .button-usl div {
@@ -386,6 +389,7 @@ color: #2568A8;
   background-color: #A5A8B0; 
   border-top-right-radius: 2px; 
   border-bottom-right-radius: 2px;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-right::after {
@@ -398,6 +402,7 @@ color: #2568A8;
   border-top: 2px solid #A5A8B0;  
   border-right: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(45deg); 
+  transition: all 0.3s ease-in;
 }
 
 .arrow-right:hover::before {
@@ -429,7 +434,7 @@ color: #2568A8;
   background-color: #A5A8B0; 
   border-top-left-radius: 2px; 
   border-bottom-left-radius: 2px;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left::after {
@@ -442,7 +447,7 @@ color: #2568A8;
   border-top: 2px solid #A5A8B0;  
   border-left: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(-45deg); 
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left:hover::before {
@@ -1764,7 +1769,7 @@ font-weight: 600;
 font-size: 18px;
 line-height: 24px;
 color: #2568A8;
-
+transition: all 0.3s ease-in;
 }
 
 .o_comp-foot:hover {
@@ -1781,6 +1786,7 @@ font-size: 18px;
 line-height: 24px;
 color: #2568A8;
 padding-top: 20px;
+transition: all 0.3s ease-in;
 }
 
 .usl-foot:hover {
@@ -1797,6 +1803,7 @@ font-size: 18px;
 line-height: 24px;
 color: #2568A8;
 padding-top: 20px;
+transition: all 0.3s ease-in;
 }
 
 .contacts-foot:hover {
@@ -1813,6 +1820,11 @@ font-size: 18px;
 line-height: 24px;
 color: #2568A8;
 padding-top: 20px;
+transition: all 0.3s ease-in;
+}
+
+.vacancy-foot:hover {
+    color: #3E8BC5;
 }
 
 .address-foot {
