@@ -66,27 +66,41 @@ padding: 20px;
     color: #2568A8;
 }
 
+.icons {
+    display: flex;
+}
+
+.contact-info {
+    display: flex;
+    padding: 20px;
+    font-weight: 600;
+}
+
 .whatsapp {
     padding: 0px;
     width: 18px;
     height: 18px;
+    display: block;
 }
 
 .viber {
     padding-left: 10px;
     width: 17px;
     height: 18px;
+    display: block;
 }
 
 .number1 {
     color: #2568A8;
     font-weight: 600px;
-    padding-left: 10px;
+    padding-left: 20px;
+    display: block;
 }
 .number2 {
     color: #2568A8;
     font-weight: 600px;
-    padding-left: 20px;
+    padding-left: 30px;
+    display: block;
 }
 
 
@@ -94,6 +108,7 @@ padding: 20px;
     padding: 18px 20px;
     border: 2px solid #2568A8;
     text-decoration: none;
+    margin: 5px;
 }
 
 
@@ -326,15 +341,14 @@ color: #FFFFFF;
     background-color: #FFFFFF;
     box-sizing: border-box;
     width: 223px;
-height: 60px;
+padding: 10px 10px;
 margin-top: 0px;
 cursor: pointer;
 }
 
 .button-usl div {
     /* Посмотреть услуги */
-padding-top: 20px;
-padding-left: 40px;
+padding: 10px 25px;
 font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
