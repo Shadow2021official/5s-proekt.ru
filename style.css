@@ -714,7 +714,7 @@ position: absolute;
 
 /* Rectangle 462 */
 width: 520px;
-height: 220px;
+padding: 20px 0 130px;
 background: rgba(10, 72, 119, 0.8);
 border-radius: 2px;
 cursor: pointer;
@@ -743,7 +743,7 @@ color: #FFFFFF;
 
 .button-dor-hoz {
     width: 520px;
-height: 220px;
+padding: 20px 0 130px;
 background: rgba(10, 72, 119, 0.8);
 border-radius: 2px;
 cursor: pointer;
@@ -777,7 +777,7 @@ color: #FFFFFF;
 
 .button-arh {
     width: 520px;
-height: 220px;
+padding: 20px 0 130px;
 background: rgba(10, 72, 119, 0.8);
 border-radius: 2px;
 cursor: pointer;
@@ -808,7 +808,7 @@ padding-top: 30px;
 
 .button-programm {
     width: 520px;
-height: 220px;
+padding: 20px 0 140px;
 background: rgba(10, 72, 119, 0.8);
 border-radius: 2px;
 cursor: pointer;
@@ -1474,6 +1474,7 @@ padding-top: 83px;
   background-color: #A5A8B0; 
   border-top-right-radius: 2px; 
   border-bottom-right-radius: 2px;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-right6::after {
@@ -1486,6 +1487,25 @@ padding-top: 83px;
   border-top: 2px solid #A5A8B0;  
   border-right: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(45deg); 
+  transition: all 0.3s ease-in;
+}
+
+.arrow-right6:hover::after {
+    border-top: 2px solid #215D97;  
+    border-right: 2px solid #215D97;
+}
+
+.arrow-right6:hover::before {
+    background-color: #215D97; 
+}
+
+.arrow-left7:hover::after {
+    border-top: 2px solid #215D97;  
+    border-left: 2px solid #215D97;
+}
+
+.arrow-left7:hover::before {
+    background-color: #215D97; 
 }
 
 .arrow-left7 {
@@ -1495,6 +1515,7 @@ padding-top: 83px;
   height: 10px;
   margin-top: 40px;
   margin-left: 160px;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left7::before {
@@ -1508,7 +1529,7 @@ padding-top: 83px;
   background-color: #A5A8B0; 
   border-top-left-radius: 2px; 
   border-bottom-left-radius: 2px;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left7::after {
@@ -1521,7 +1542,7 @@ padding-top: 83px;
   border-top: 2px solid #A5A8B0;  
   border-left: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(-45deg); 
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .imgs-udost {
