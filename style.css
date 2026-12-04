@@ -929,6 +929,7 @@ padding-top: 15px;
   background-color: #A5A8B0; 
   border-top-right-radius: 2px; 
   border-bottom-right-radius: 2px;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-right2::after {
@@ -941,6 +942,7 @@ padding-top: 15px;
   border-top: 2px solid #A5A8B0;  
   border-right: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(45deg); 
+  transition: all 0.3s ease-in;
 }
 
 .arrow-right2:hover::before {
@@ -972,7 +974,7 @@ padding-top: 15px;
   background-color: #A5A8B0; 
   border-top-left-radius: 2px; 
   border-bottom-left-radius: 2px;
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left2::after {
@@ -985,7 +987,7 @@ padding-top: 15px;
   border-top: 2px solid #A5A8B0;  
   border-left: 2px solid #A5A8B0;
   transform: translateY(-50%) rotate(-45deg); 
-  transition: background-color 0.3s;
+  transition: all 0.3s ease-in;
 }
 
 .arrow-left2:hover::before {
