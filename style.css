@@ -2447,7 +2447,8 @@ color: #2568A8;
     margin: 0;
     width: 320px;
     height: auto;
-    padding: 100px 0px 80px;
+    padding: 50px 0px 20px;
+    gap: 30px;
 }
 
 .arrow-right {
@@ -3279,10 +3280,16 @@ padding-top: 15px;
 
 .backgr-map {
     /* Map */
+    width: 320px;
 height: auto;
 min-height: 416px;
 background: #F0F7FC;
 margin-top: 0px;
+}
+
+.container-map {
+    display: flex;
+    flex-direction: column;
 }
 
 .head-map {
@@ -3350,9 +3357,9 @@ padding-top: 15px;
     /* Map */
 
 width: 280px;
-height: 160px;
-margin-top: 20px;
-padding-left: 0px;
+height: auto;
+top: 240px;
+left: 15px;
 z-index: 1;
 }
 
