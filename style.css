@@ -1782,8 +1782,6 @@ padding-top: 69px;
 
 .o_comp-foot {
     /* О компании */
-
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 18px;
@@ -1799,7 +1797,6 @@ transition: all 0.3s ease-in;
 .usl-foot {
     /* Услуги */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 18px;
@@ -1866,7 +1863,6 @@ color: #2568A8;
 .text-add {
     /* 160000, г. Вологда, Пречистенская наб., д. 72, оф. 1Н */
     width: 160px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1878,18 +1874,17 @@ color: #2D2B2D;
 .head-oper {
     /* Режим работы */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 16px;
 line-height: 22px;
 color: #2568A8;
 padding-top: 20px;
+
 }
 
 .text-oper {
     width: 120px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1917,18 +1912,17 @@ color: #2568A8;
 .number2-foot {
     /* +7 (911) 501-35-32 */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 28px;
 line-height: 28px;
 color: #2568A8;
 padding-top: 20px;
+
 }
 
 .email-foot {
     
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1936,6 +1930,7 @@ line-height: 22px;
 color: #2D2B2D;
 text-decoration: underline;
 padding-top: 20px;
+
 }
 
 .icons-foot {
@@ -1964,7 +1959,6 @@ margin-top: 70px;
 .copyr {
     /* © 2020 ООО «5С-Проект» */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1976,7 +1970,6 @@ color: #A2B8CD;
 .confid {
     /* Политика конфиденциальности */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1987,9 +1980,8 @@ padding-left: 28px;
 }
 
 .sdel {
-    /* Сделано в */
+
 width: 78px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -2199,7 +2191,6 @@ color: #2568A8;
 }
 
 .phone2 {
-    /* +7 (911) 501-35-32 */
 
 width: 160px;
 height: 22px;
@@ -3576,7 +3567,6 @@ padding-left: 10px;
 }
 
 .email-form::placeholder {
-    /* Наименование организации */
 
 font-family: 'Ubuntu';
 font-style: normal;
@@ -3610,7 +3600,7 @@ transition: all 0.4s ease-in;
 }
 
 .text-obr {
-    /* Нажимая кнопку, вы соглашаетесь на обработку персональных данных */
+    
 width: 230px;
 height: 36px;
 font-family: 'Ubuntu';
