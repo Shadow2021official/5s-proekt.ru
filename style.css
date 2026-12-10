@@ -2626,12 +2626,10 @@ padding-top: 25px;
     /* 803 */
     order: 3;
 width: 544px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 40px;
 line-height: 100px;
-/* identical to box height, or 100% */
 color: #2568A8;
 margin-left: 10px;
 margin-top: -40px;
@@ -2643,7 +2641,6 @@ display: flex;
 
 width: 130px;
 height: 52px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 12px;
@@ -2654,9 +2651,8 @@ padding-left: 10px;
 }
 
 .fo {
-    /* 442 */
+   
 order: 2;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 40px;
@@ -2671,14 +2667,10 @@ margin-top: -30px;
     /* клиента остались довольны */
 
 width: 130px;
-height: 32px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 12px;
 line-height: 26px;
-/* or 137% */
-/* Style */
 color: #2D2B2D;
 padding-top: 20px;
 padding-left: 10px;
@@ -2698,7 +2690,6 @@ padding-left: 10px;
 
 width: 253px;
 height: 44px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 18px;
@@ -2753,7 +2744,6 @@ transition: all 0.4s ease-in;
 .button-shkh div {
     padding-left: 40px;
     padding-top: 25px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 16px;
