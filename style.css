@@ -308,7 +308,6 @@ background: #3E8BC5;
 .development {
     /* Разработка и актуализация проектов в сфере ЖКХ */
 width: 548px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
@@ -326,7 +325,6 @@ margin-top: 0px;
     /* Помощь сертифицированных специалистов */
 width: 550px;
 margin-top: 0px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 24px;
@@ -349,7 +347,6 @@ transition: all 0.3s ease-in;
 .button-usl div {
     /* Посмотреть услуги */
 padding: 10px 25px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 16px;
@@ -518,7 +515,6 @@ background: #F0F7FC;
     /* Преимущества */
 width: 713px;
 padding-top: 51px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 95px;
@@ -533,7 +529,6 @@ padding-top: 60px;
 width: 433px;
 height: 48px;
 margin-top: -31px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
@@ -546,7 +541,6 @@ color: #2D2B2D;
 
 width: 630px;
 height: 339px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 18px;
@@ -563,7 +557,6 @@ padding-left: 20px;
     /* 7лет */
 width: 544px;
 height: 100px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 100px;
@@ -575,7 +568,6 @@ display: flex;
 }
 
 .let {
-    font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 50px;
@@ -588,25 +580,22 @@ padding-left: 0;
 .succes-work {
 /* успешной работы по всей России */
 width: 169px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 19px;
 line-height: 26px;
 color: #2D2B2D;
 padding-left: 40px;
-padding-top: 60px;
+padding-top: 70px;
 }
 
 .nin-zero {
     /* 803 */
 width: 544px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 100px;
 line-height: 100px;
-/* identical to box height, or 100% */
 color: #2568A8;
 margin-left: 30px;
 margin-top: 0px;
@@ -620,7 +609,6 @@ width: 165.8px;
 height: 52px;
 right: 413px;
 top: 922px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 19px;
@@ -2598,7 +2586,7 @@ display: flex;
 }
 
 .let {
-    font-family: 'Ubuntu';
+
 font-style: normal;
 font-weight: 700;
 font-size: 20px;
@@ -2609,14 +2597,12 @@ padding-left: 0;
 }
 
 .succes-work {
+
 /* успешной работы по всей России */
 width: 169px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 12px;
-/* or 137% */
-/* Style */
 color: #2D2B2D;
 padding-left: 20px;
 padding-top: 25px;
