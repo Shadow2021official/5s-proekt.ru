@@ -524,7 +524,6 @@ padding-top: 60px;
 }
 
 .priority {
-    /* Приоритеты компании */
 
 width: 433px;
 height: 48px;
@@ -625,7 +624,6 @@ width: 554.48px;
 height: 100px;
 right: 596.52px;
 top: 1004px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 100px;
@@ -643,7 +641,6 @@ width: 168.47px;
 height: 52px;
 right: 413px;
 top: 1068px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 19px;
@@ -671,7 +668,6 @@ width: 534px;
 height: 96px;
 right: 1071px;
 top: 1354px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
@@ -717,7 +713,6 @@ transition: all 0.4s ease-in;
 
     padding-left: 60px;
     padding-top: 30px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 34px;
