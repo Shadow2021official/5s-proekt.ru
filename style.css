@@ -827,7 +827,6 @@ background: #F0F7FC;
 
 width: 399px;
 padding-top: 64px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 95px;
@@ -839,7 +838,6 @@ margin-left: 40px;
 .rost-comp {
     /* Рост компании */
 width: 282px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
@@ -859,7 +857,6 @@ margin-top: 51px;
     /* 2020 */
 width: 141px;
 height: 72px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 62px;
@@ -874,7 +871,6 @@ padding-top: 5px;
 
 width: 141px;
 height: 48px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 62px;
