@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 document.addEventListener('DOMContentLoaded', function() {
-  const burgerBtn = document.getElementById('burgerBtn'); // Ваша кнопка
+  const burgerBtn = document.getElementById('burgerBtn'); // кнопка
   const mobileMenu = document.getElementById('mobileMenu');
   
   const mainPanel = document.getElementById('mainPanel');
