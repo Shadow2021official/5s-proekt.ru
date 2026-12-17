@@ -1290,7 +1290,6 @@ padding-left: 210px;
     /* Подписание актаи оплата счета */
 
 width: 200px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 18px;
@@ -1304,7 +1303,6 @@ padding-left: 150px;
     /* После согласования проекта подписывается акт выполненных работ и оплачивается счет Заказчиком */
 
 width: 370px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -1333,7 +1331,6 @@ z-index: 1;
     /* Карта оказания услуг */
 position: relative;
 width: 407px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
