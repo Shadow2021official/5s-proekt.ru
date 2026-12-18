@@ -1402,7 +1402,6 @@ z-index: 5;
     /* Удостоверенияи сертификаты */
 
 width: 300px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 700;
 font-size: 38px;
@@ -1506,6 +1505,7 @@ padding-top: 83px;
     padding-left: 80px;
     padding-top: 80px;
     display: flex;
+    
 }
 
 .imgs-udost img {
@@ -1534,7 +1534,6 @@ margin-left: -50px;
 
 width: 422px;
 height: 120px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 500;
 font-size: 50px;
@@ -3334,15 +3333,15 @@ padding-left: 10px;
     padding-left: 71px;
     padding-top: 30px;
     display: flex;
+    overflow-y: auto;
+    gap: 150px;
+    overflow-y: auto;
+  scrollbar-width: none;
 }
 
 .imgs-udost img {
     padding: 0px;
     width: 178px;
-}
-
-.udost2, .udost3 {
-    display: none;
 }
 
 .hr-down2 {
@@ -3360,7 +3359,7 @@ width: 101px;
 height: 0px;
 border: 3px solid #0F4272;
 margin-top: -3px;
-margin-left: -5px;
+margin-left: -3px;
 }
 
 .backgr5 {

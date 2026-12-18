@@ -83,4 +83,16 @@ document.addEventListener('DOMContentLoaded', function() {
       mainPanel.classList.add('active');
     });
   }
+
+const slider = document.querySelector('.imgs-udost');
+const track  = document.querySelector('.hr-down2');
+const thumb  = document.querySelector('.hr-down2 div');
+
+slider.addEventListener('scroll', () => {
+  const maxScroll = slider.scrollWidth - slider.clientWidth;
+  const progress = maxScroll > 0 ? slider.scrollLeft / maxScroll : 0;
+
+  const maxMove = track.clientWidth - thumb.offsetWidth;
+  thumb.style.transform = `translateX(${progress * maxMove}px)`;
+});
 });
