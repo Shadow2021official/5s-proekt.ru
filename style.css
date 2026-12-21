@@ -3433,7 +3433,6 @@ padding-top: 20px;
 .org::placeholder {
     /* Наименование организации */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
@@ -3455,7 +3454,6 @@ padding-left: 10px;
 .fio::placeholder {
     /* Наименование организации */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 16px;
