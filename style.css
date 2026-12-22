@@ -45,21 +45,18 @@ header {
 color: #2D2B2D;
 text-decoration: none;
 padding: 20px;
+transition: all 0.5s ease-in;
 }
 
 .o_comp:hover {
     color: #2568A8;
 }
 
-.usl {
-    color:#2D2B2D;
-    padding: 20px;
-}
-
 .contacts {
     color:#2D2B2D;
     padding: 20px;
     text-decoration: none;
+    transition: all 0.5s ease-in;
 }
 
 .contacts:hover {
@@ -134,7 +131,8 @@ padding: 20px;
 
 .dropdown-label {
   padding: 0px;      
-  cursor: pointer;         
+  cursor: pointer;
+  transition: all 0.5s ease-in;      
 }
 
 .dropdown-label:hover {
@@ -3541,7 +3539,6 @@ transition: all 0.4s ease-in;
     
 width: 230px;
 height: 36px;
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 400;
 font-size: 13px;
@@ -3570,7 +3567,6 @@ padding-bottom: 38px;
 }
 
 .logo-foot {
-    /* ЂЃ£Ѓ 1 */
 
 width: 148px;
 height: 53px;
@@ -3584,9 +3580,7 @@ padding-top: 69px;
 }
 
 .o_comp-foot {
-    /* О компании */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 14px;
