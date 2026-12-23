@@ -1752,7 +1752,6 @@ transition: all 0.3s ease-in;
 }
 
 .usl-foot {
-    /* Услуги */
 
 font-style: normal;
 font-weight: 600;
@@ -1768,9 +1767,7 @@ transition: all 0.3s ease-in;
 }
 
 .contacts-foot {
-    /* Контакты */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 18px;
