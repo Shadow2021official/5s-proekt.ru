@@ -1782,9 +1782,7 @@ transition: all 0.3s ease-in;
 }
 
 .vacancy-foot {
-    /* Вакансии */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 18px;
@@ -1792,6 +1790,7 @@ line-height: 24px;
 color: #2568A8;
 padding-top: 20px;
 transition: all 0.3s ease-in;
+
 }
 
 .vacancy-foot:hover {
@@ -1803,9 +1802,7 @@ transition: all 0.3s ease-in;
 }
 
 .head-add {
-    /* Адрес */
 
-font-family: 'Ubuntu';
 font-style: normal;
 font-weight: 600;
 font-size: 16px;
